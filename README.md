@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/ligong-purge-icon.jpg" width="140" height="140" alt="力工清除 Skill logo" />
+  <img src="assets/ligong-purge-icon.jpg" width="140" height="140" alt="anti-力工梭哈-skill logo" />
 </p>
 
-<h1 align="center">力工清除 Skill · ligong-purge-skill</h1>
+<h1 align="center">anti-力工梭哈-skill · anti-ligong-suoha-skill</h1>
 
 <p align="center">
   <strong>Stop starving yourself to save up for one big simp payout. Send a photo and a budget, get the 3 upgrades that actually make you hotter — face, body, fit, voice, life — then go get the date.</strong>
@@ -70,15 +70,15 @@ flowchart TD
 
 **Input:** front photo, full-body photo, "budget ¥1,500, what should I change? Also thinking of buying a ¥900 cologne."
 
-| Plain AI | 力工清除 Skill |
+| Plain AI | anti-力工梭哈-skill |
 | --- | --- |
 | "Exercise regularly, eat healthy, dress well, be confident, and choose a fragrance that suits your personality." | **Biggest drag right now:** high body fat — round face, no jawline, T-shirt hanging off the shoulders.<br>**Top 3:**<br>1. Cut fat + full-body lifting 3x/week, ~1.6 g protein per kg → `ligong-body`<br>2. New haircut, sides faded, top with height. Barber script: "Sides 2 to 1, top 6 cm, textured, fringe to the side." → `ligong-face`<br>3. Kill the oversized logo tee; ¥1,500 on 2 fitted tops, 1 straight-leg trouser, hem the trousers → `ligong-style`<br>**Skip for now:** the ¥900 cologne. Get hygiene and antiperspirant sorted first; scent matters up close, not in photos. |
 
 ### Install
 
 ```bash
-git clone https://github.com/Super-Stud/ligong-purge-skill.git
-cd ligong-purge-skill
+git clone https://github.com/Super-Stud/anti-ligong-suoha-skill.git
+cd anti-ligong-suoha-skill
 ./scripts/install.sh claude   # or: codex | cursor | gemini | opencode | workbuddy | openclaw | agents | all
 ```
 
@@ -161,15 +161,15 @@ flowchart TD
 
 **输入：** 正面照、全身照，“预算 1500，先改哪？另外想买一瓶 900 的香水。”
 
-| 普通 AI | 力工清除 Skill |
+| 普通 AI | anti-力工梭哈-skill |
 | --- | --- |
 | “坚持运动、健康饮食、注意穿搭、保持自信，选择适合自己气质的香水。” | **现在最拖后腿的：** 体脂偏高，脸圆没下颌线，T 恤从肩膀上挂下来。<br>**Top 3：**<br>1. 减脂 + 每周 3 次全身力量训练，蛋白质约 1.6 g/kg → `ligong-body`<br>2. 换发型，两侧渐变、顶部做高度。理发师指令：“两侧从 2 号渐变到 1 号，顶部留 6 厘米做纹理，刘海侧分。” → `ligong-face`<br>3. 扔掉那件大 Logo 宽松 T；1500 买 2 件合身上衣、1 条直筒裤，裤脚改短 → `ligong-style`<br>**先别买：** 900 的香水。先把清洁和止汗做好，气味是近距离相处的事，照片里闻不到。 |
 
 ### 安装
 
 ```bash
-git clone https://github.com/Super-Stud/ligong-purge-skill.git
-cd ligong-purge-skill
+git clone https://github.com/Super-Stud/anti-ligong-suoha-skill.git
+cd anti-ligong-suoha-skill
 ./scripts/install.sh claude   # 或：codex | cursor | gemini | opencode | workbuddy | openclaw | agents | all
 ```
 
