@@ -1,6 +1,6 @@
 ---
 name: ligong-voice
-description: "声音、气场与框架。听 30 秒语音或看视频，每次只改一个问题：打开胸肩、放松共鸣不压嗓、放慢语速、句尾往下收、去掉口头禅和道歉式解释；附冷静框架和边界感的短演练。Voice, presence and frame module of 力工清除 Skill. Triggers: 声音, 语音, 语速, 口头禅, 没底气, 讨好, 尬笑, 不会拒绝, 气场, voice, charisma, confidence, boundaries."
+description: "声音、气场与框架。听 30 秒语音或看视频，每次只改一个问题：打开胸肩、放松共鸣不压嗓、放慢语速、句尾往下收、去掉口头禅和道歉式解释；附冷静框架和边界感的短演练。Voice, presence and frame module of anti-力工梭哈-skill. Triggers: 声音, 语音, 语速, 口头禅, 没底气, 讨好, 尬笑, 不会拒绝, 气场, voice, charisma, confidence, boundaries."
 license: MIT
 metadata:
   role: leaf
@@ -43,6 +43,8 @@ metadata:
 5. **去口头禅**：把口头禅换成停顿。停顿比“那个那个”有力。
 6. **去掉讨好和过度解释**：拒绝或表达不同意见时，一句话说完就停，不补三句理由，不先说“不好意思啊”。
 
+具体练法：用 `references/drills.md` 里带 `/` 停顿标记的 30 秒朗读稿，先按平时的样子录一遍，再按停顿标记录一遍，对比语速、口头禅和句尾。
+
 ## 框架与边界
 
 - 想要什么直接说，不用暗示、不用付出来换（对应 `ligong-mindset`）。
@@ -67,7 +69,7 @@ metadata:
 
 ## 输出格式
 
-```
+```text
 听到的问题：<按明显程度列 1–3 个>
 这次只改：<一个>
 怎么练：<具体练习，每天几分钟>

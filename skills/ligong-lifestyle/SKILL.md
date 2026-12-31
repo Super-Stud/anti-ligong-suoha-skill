@@ -1,6 +1,6 @@
 ---
 name: ligong-lifestyle
-description: "生活质感与展示。打破“上班—外卖—打游戏”的循环，每周固定一个低成本、能反复见到同一批人的线下活动；给出不尴尬的拍照规则（约 1.5 米距离、光线、睡眠、舒展姿态），然后把照片交给 hookup-profile。Lifestyle and photo display module of 力工清除 Skill. Triggers: 生活单调, 没社交, 宅, 拍照, 自拍, 照片丑, 资料页照片, lifestyle, photos, selfie."
+description: "生活质感与展示。打破“上班—外卖—打游戏”的循环，每周固定一个低成本、能反复见到同一批人的线下活动；给出不尴尬的拍照规则（约 1.5 米距离、光线、睡眠、舒展姿态），然后把照片交给 hookup-profile。Lifestyle and photo display module of anti-力工梭哈-skill. Triggers: 生活单调, 没社交, 宅, 拍照, 自拍, 照片丑, 资料页照片, lifestyle, photos, selfie."
 license: MIT
 metadata:
   role: leaf

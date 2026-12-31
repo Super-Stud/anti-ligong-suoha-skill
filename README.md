@@ -2,7 +2,7 @@
   <img src="assets/ligong-purge-icon.jpg" width="140" height="140" alt="anti-力工梭哈-skill logo" />
 </p>
 
-<h1 align="center">anti-力工梭哈-skill · anti-ligong-suoha-skill</h1>
+<h1 align="center">anti-力工梭哈-skill</h1>
 
 <p align="center">
   <strong>Stop starving yourself to save up for one big simp payout. Send a photo and a budget, get the 3 upgrades that actually make you hotter — face, body, fit, voice, life — then go get the date.</strong>
@@ -58,12 +58,12 @@ flowchart TD
 
 | Skill | Job |
 | --- | --- |
-| `ligong-purge` | Router. Reads whatever you send, finds what drags you down most, returns at most 3 moves, routes to 1–2 sub-skills. |
+| `ligong-purge` | Router. Checks the entry rules first (dating questions go to hookup-skill, money impulses go to stop-loss, single questions get a single answer), then finds what drags you down most and returns at most 3 do-today moves, pulled from up to 3 sub-skills and merged into one answer with one budget split. |
 | `ligong-mindset` | Spots covert contracts, one-sided spending and impulse payouts; redirects money to yourself. |
-| `ligong-face` | Front + side photo → 3 cheap, reversible fixes and a script you can read to your barber. |
-| `ligong-body` | Branches by build (high body fat / skinny / skinny-fat); shoulders, back, upper chest, fat loss, posture. |
-| `ligong-style` | Wardrobe audit first, fit and silhouette over logos, ¥500 / ¥1,500 / ¥3,000 plans, hygiene before cologne. |
-| `ligong-voice` | 30-second voice check, one fix at a time, plus short drills for calm boundaries. |
+| `ligong-face` | Front + side photo → cheap, reversible fixes and a full Chinese or English script you can read to your barber. Face shape sets the silhouette, hair texture decides how the sides are handled. |
+| `ligong-body` | Branches by build (high body fat / skinny / skinny-fat); shoulders, back, upper chest, fat loss, posture. Gym plan plus a dorm / zero-gym version. |
+| `ligong-style` | Wardrobe audit first (or the full-body photo if there is no wardrobe shot), fit and silhouette over logos, ¥500 / ¥1,500 / ¥3,000 plans, Taobao search terms and flat-lay sizing, hygiene before cologne. |
+| `ligong-voice` | 30-second voice check, one fix at a time, plus 30-second read-aloud scripts with pause marks and short drills for calm boundaries. |
 | `ligong-lifestyle` | One repeatable weekly activity, non-cringe photo rules, handoff to hookup-profile. |
 
 ### Before & after
@@ -72,7 +72,7 @@ flowchart TD
 
 | Plain AI | anti-力工梭哈-skill |
 | --- | --- |
-| "Exercise regularly, eat healthy, dress well, be confident, and choose a fragrance that suits your personality." | **Biggest drag right now:** high body fat — round face, no jawline, T-shirt hanging off the shoulders.<br>**Top 3:**<br>1. Cut fat + full-body lifting 3x/week, ~1.6 g protein per kg → `ligong-body`<br>2. New haircut, sides faded, top with height. Barber script: "Sides 2 to 1, top 6 cm, textured, fringe to the side." → `ligong-face`<br>3. Kill the oversized logo tee; ¥1,500 on 2 fitted tops, 1 straight-leg trouser, hem the trousers → `ligong-style`<br>**Skip for now:** the ¥900 cologne. Get hygiene and antiperspirant sorted first; scent matters up close, not in photos. |
+| "Exercise regularly, eat healthy, dress well, be confident, and choose a fragrance that suits your personality." | A card that fits on one phone screen:<br><br><pre>[Anti-Ligong Diagnostic]<br>Wake-up call: Your tee is sliding off your shoulders. A ¥900 cologne won't save it.<br>1. Pants & tops: hem the dragging sweatpants, ditch the pilled logo tee<br>2. Hair: cut this week, keep the sides from sticking out, top at 6 cm<br>3. Body: train 3 times this week, lose fat before anything else<br>Don't buy yet: the ¥900 cologne<br>Back in 4 weeks: same angle, one photo, see what actually changed</pre><br><br>Below the card: the full barber script, the exact exercises with sets and reps (a dorm version if there's no gym), Taobao search terms and how to measure a shirt you already own, and how the ¥1,500 is split once across all three. |
 
 ### Install
 
@@ -149,12 +149,12 @@ flowchart TD
 
 | Skill | 干什么 |
 | --- | --- |
-| `ligong-purge` | 总路由。看你丢来的东西，找出最拖后腿的地方，最多给 3 件事，派给 1–2 个子 skill。 |
+| `ligong-purge` | 总路由。先看入口规则（问约会的交给 hookup-skill，冲动花钱的先止损，只问一项就只答一项），再找出最拖后腿的地方，最多给 3 件今天就能照做的事，从最多 3 个子模块各取 1 件，合成一份回答，预算只统一分一次。 |
 | `ligong-mindset` | 揪出隐性契约、单向花钱和冲动爆金币，把钱转回自己身上。 |
-| `ligong-face` | 正面 + 侧面照 → 3 个便宜、可逆的改动，外加能直接念给理发师的指令。 |
-| `ligong-body` | 按偏胖 / 偏瘦窄肩 / 瘦胖子分支；肩、背、上胸、减脂、体态。 |
-| `ligong-style` | 先盘衣柜，合身和廓形压过 Logo，¥500 / ¥1,500 / ¥3,000 三档清单，先干净再香水。 |
-| `ligong-voice` | 30 秒语音体检，一次只改一个问题，附冷静边界的短演练。 |
+| `ligong-face` | 正面 + 侧面照 → 便宜、可逆的改动，外加能直接念给理发师的中英文整段指令。先按脸型定轮廓，再按发质处理两侧。 |
+| `ligong-body` | 按偏胖 / 偏瘦窄肩 / 瘦胖子分支；肩、背、上胸、减脂、体态。有健身房版和宿舍零器械版。 |
+| `ligong-style` | 先盘衣柜（没衣柜照就看全身照），合身和廓形压过 Logo，¥500 / ¥1,500 / ¥3,000 三档清单，附淘宝搜词和平铺量尺码，先干净再香水。 |
+| `ligong-voice` | 30 秒语音体检，一次只改一个问题，附带停顿标记的 30 秒朗读稿和冷静边界的短演练。 |
 | `ligong-lifestyle` | 每周一个固定活动，不尴尬的拍照规则，然后交给 hookup-profile。 |
 
 ### 改造前后对比
@@ -163,7 +163,7 @@ flowchart TD
 
 | 普通 AI | anti-力工梭哈-skill |
 | --- | --- |
-| “坚持运动、健康饮食、注意穿搭、保持自信，选择适合自己气质的香水。” | **现在最拖后腿的：** 体脂偏高，脸圆没下颌线，T 恤从肩膀上挂下来。<br>**Top 3：**<br>1. 减脂 + 每周 3 次全身力量训练，蛋白质约 1.6 g/kg → `ligong-body`<br>2. 换发型，两侧渐变、顶部做高度。理发师指令：“两侧从 2 号渐变到 1 号，顶部留 6 厘米做纹理，刘海侧分。” → `ligong-face`<br>3. 扔掉那件大 Logo 宽松 T；1500 买 2 件合身上衣、1 条直筒裤，裤脚改短 → `ligong-style`<br>**先别买：** 900 的香水。先把清洁和止汗做好，气味是近距离相处的事，照片里闻不到。 |
+| “坚持运动、健康饮食、注意穿搭、保持自信，选择适合自己气质的香水。” | 先甩一张手机一屏装得下的诊断卡：<br><br><pre>【anti-力工梭哈诊断】<br>狠话：T恤都挂不住肩了，900块香水救不了你。<br>1. 裤子和衣服：拖地运动裤改短，换掉起球大Logo T<br>2. 头发：这周剪，两侧收住外翘，顶部留6厘米<br>3. 身材：本周练3次，先减脂再谈别的<br>先别买：900块香水<br>4周后再来：同角度拍一张，看哪件真改了</pre><br><br>卡片下面给详细步骤：能直接念给理发师的整段话、具体动作和组数（没健身房就给宿舍版）、淘宝搜词和拿旧衣服平铺量尺码的方法，以及 1500 块在三件事之间怎么一次分好。 |
 
 ### 安装
 
